@@ -1,4 +1,4 @@
-# Complete Angular Study Guide
+# Complete Angular Study Guide - II M.Sc. CS - Distributed Technologies
 
 ## Table of Contents
 1. [Angular Environment Setup](#angular-environment-setup)
